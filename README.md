@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:6d28d9,100:ec4899&height=260&section=header&text=Hi,%20I'm%20Neo&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=RPL%20Student%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%20Laravel%20Enthusiast&descSize=17&descAlignY=60" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:ec4899&height=230&section=header&text=Hi,%20I'm%20Neo&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=RPL%20Student%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%20Laravel&descSize=16&descAlignY=58" width="100%" alt="Header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=%3E+Building+web+apps+with+Laravel;%3E+Clean+code%2C+clear+structure;%3E+Learning+something+new+every+day;%3E+First%2C+solve+the+problem.+Then%2C+write+the+code." alt="Typing SVG" />
 
@@ -12,7 +12,7 @@
 <a href="https://github.com/neo33913-afk?tab=repositories">
   <img src="https://img.shields.io/github/stars/neo33913-afk?label=Stars&style=for-the-badge&logo=github&logoColor=white&color=db2777&labelColor=0f172a" alt="Stars" />
 </a>
-<img src="https://img.shields.io/badge/Open%20to%20collaborate-16a34a?style=for-the-badge&logo=handshake&logoColor=white&labelColor=0f172a" alt="Open to collaborate" />
+<img src="https://img.shields.io/badge/Open%20to%20collaborate-16a34a?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Open to collaborate" />
 <img src="https://komarev.com/ghpvc/?username=neo33913-afk&label=Profile%20views&color=6d28d9&style=for-the-badge&labelColor=0f172a" alt="Profile views" />
 
 <br/><br/>
@@ -45,15 +45,13 @@ I like turning ideas into working things — from a simple form that saves to a 
 <td width="42%" valign="top">
 
 ```text
-┌───────────────────────────────┐
-│  👤 Name      Neo             │
-│  🎓 Role      RPL Student     │
-│  🎯 Focus     Web Development │
-│  ⚙️  Backend   PHP · Laravel   │
-│  🖼️  Frontend  Vue · Bootstrap │
-│  🗄️  Database  MySQL · MariaDB │
-│  ☕ Fuel      Coffee + Code   │
-└───────────────────────────────┘
+Name      Neo
+Role      RPL Student
+Focus     Web Development
+Backend   PHP · Laravel
+Frontend  Vue.js · Bootstrap
+Database  MySQL · MariaDB
+Fuel      Coffee + Code
 ```
 
 </td>
