@@ -1,30 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:ec4899&height=230&section=header&text=Hi,%20I'm%20Neo&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=RPL%20Student%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%20Laravel&descSize=16&descAlignY=58" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1026,50:1d4ed8,100:22d3ee&height=230&section=header&text=Hi,%20I'm%20Neo&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=RPL%20Student%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%20Laravel&descSize=16&descAlignY=58" width="100%" alt="Header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=%3E+Building+web+apps+with+Laravel;%3E+Clean+code%2C+clear+structure;%3E+Learning+something+new+every+day;%3E+First%2C+solve+the+problem.+Then%2C+write+the+code." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=800&color=7DD3FC&center=true&vCenter=true&width=760&height=50&lines=%3E+Building+web+apps+with+Laravel;%3E+Clean+code%2C+clear+structure;%3E+Learning+something+new+every+day;%3E+First%2C+solve+the+problem.+Then%2C+write+the+code." alt="Typing SVG" />
 
 <br/>
 
 <a href="https://github.com/neo33913-afk?tab=followers">
-  <img src="https://img.shields.io/github/followers/neo33913-afk?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=6d28d9&labelColor=0f172a" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/neo33913-afk?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=3B82F6&labelColor=0f172a" alt="Followers" />
 </a>
 <a href="https://github.com/neo33913-afk?tab=repositories">
-  <img src="https://img.shields.io/github/stars/neo33913-afk?label=Stars&style=for-the-badge&logo=github&logoColor=white&color=db2777&labelColor=0f172a" alt="Stars" />
+  <img src="https://img.shields.io/github/stars/neo33913-afk?label=Stars&style=for-the-badge&logo=github&logoColor=white&color=06B6D4&labelColor=0f172a" alt="Stars" />
 </a>
 <img src="https://img.shields.io/badge/Open%20to%20collaborate-16a34a?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Open to collaborate" />
-<img src="https://komarev.com/ghpvc/?username=neo33913-afk&label=Profile%20views&color=6d28d9&style=for-the-badge&labelColor=0f172a" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=neo33913-afk&label=Profile%20views&color=3B82F6&style=for-the-badge&labelColor=0f172a" alt="Profile views" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Laravel-Main%20Stack-FF2D20?style=flat-square&logo=laravel&logoColor=white&labelColor=0f172a" alt="Laravel" />
 <img src="https://img.shields.io/badge/Vue.js-Learning-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white&labelColor=0f172a" alt="Vue" />
-<img src="https://img.shields.io/badge/Status-Always%20Building-A78BFA?style=flat-square&labelColor=0f172a" alt="Status" />
-<img src="https://img.shields.io/badge/Location-Indonesia-ec4899?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0f172a" alt="Location" />
+<img src="https://img.shields.io/badge/Status-Always%20Building-0ea5e9?style=flat-square&labelColor=0f172a" alt="Status" />
+<img src="https://img.shields.io/badge/Location-Indonesia-22D3EE?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0f172a" alt="Location" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:ec4899&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:22d3ee&height=2" width="100%" alt="divider" />
 
 ## 👋 About Me
 
@@ -58,7 +58,7 @@ Fuel      Coffee + Code
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:ec4899&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:22d3ee&height=2" width="100%" alt="divider" />
 
 ## 🛠️ Tech Stack
 
@@ -82,30 +82,30 @@ Fuel      Coffee + Code
 | 🗄️ Database | MySQL, MariaDB |
 | 🧰 Tools | XAMPP, Git, GitHub, VS Code, Composer, npm |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:ec4899&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:22d3ee&height=2" width="100%" alt="divider" />
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
 <a href="https://github.com/neo33913-afk">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=neo33913-afk&show_icons=true&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=EC4899&text_color=C9D1D9&ring_color=6D28D9&rank_icon=github&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=neo33913-afk&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7DD3FC&icon_color=22D3EE&text_color=C9D1D9&ring_color=3B82F6&rank_icon=github&count_private=true&include_all_commits=true" alt="GitHub stats" />
 </a>
 <a href="https://github.com/neo33913-afk?tab=repositories">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neo33913-afk&layout=compact&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=C9D1D9&langs_count=6" alt="Top languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neo33913-afk&layout=compact&hide_border=true&bg_color=0d1117&title_color=7DD3FC&text_color=C9D1D9&langs_count=6" alt="Top languages" />
 </a>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=neo33913-afk&theme=dark&hide_border=true&background=0D1117&ring=A78BFA&fire=EC4899&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=neo33913-afk&theme=dark&hide_border=true&background=0D1117&ring=7DD3FC&fire=22D3EE&currStreakLabel=7DD3FC&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=neo33913-afk&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=neo33913-afk&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="Trophies" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:ec4899&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:22d3ee&height=2" width="100%" alt="divider" />
 
 ## 🚀 Featured Projects
 
@@ -113,7 +113,7 @@ Fuel      Coffee + Code
   Ganti judul, deskripsi, dan link saat repo asli sudah ada.
   Opsional: pakai kartu otomatis dari repo pinned, contoh:
   <a href="https://github.com/neo33913-afk/NAMA-REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=neo33913-afk&repo=NAMA-REPO&theme=dark&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=EC4899&text_color=C9D1D9" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=neo33913-afk&repo=NAMA-REPO&theme=dark&hide_border=true&bg_color=0d1117&title_color=7DD3FC&icon_color=22D3EE&text_color=C9D1D9" />
   </a>
 -->
 
@@ -130,7 +130,7 @@ School or side project built with Laravel and MySQL.
 `Laravel` `MySQL` `Blade`
 
 <a href="https://github.com/neo33913-afk">
-  <img src="https://img.shields.io/badge/View%20repo-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="View repo" />
+  <img src="https://img.shields.io/badge/View%20repo-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="View repo" />
 </a>
 
 </td>
@@ -145,7 +145,7 @@ Interface practice with Vue.js and Bootstrap.
 `Vue.js` `Bootstrap` `JavaScript`
 
 <a href="https://github.com/neo33913-afk">
-  <img src="https://img.shields.io/badge/View%20repo-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="View repo" />
+  <img src="https://img.shields.io/badge/View%20repo-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="View repo" />
 </a>
 
 </td>
@@ -160,14 +160,14 @@ PHP and MariaDB project, from form to database.
 `PHP` `MariaDB` `XAMPP`
 
 <a href="https://github.com/neo33913-afk">
-  <img src="https://img.shields.io/badge/View%20repo-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="View repo" />
+  <img src="https://img.shields.io/badge/View%20repo-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="View repo" />
 </a>
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:ec4899&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:22d3ee&height=2" width="100%" alt="divider" />
 
 ## 🎯 Now
 
@@ -189,13 +189,13 @@ PHP and MariaDB project, from form to database.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:ec4899&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:22d3ee&height=2" width="100%" alt="divider" />
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=neo33913-afk&bg_color=0d1117&color=A78BFA&line=6D28D9&point=EC4899&area=true&area_color=6D28D9&hide_border=true" width="100%" alt="Contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=neo33913-afk&bg_color=0d1117&color=7DD3FC&line=3B82F6&point=22D3EE&area=true&area_color=3B82F6&hide_border=true" width="100%" alt="Contribution graph" />
 
 <!-- Snake animation: aktif setelah workflow snake.yml dipasang (lihat panduan) -->
 <picture>
@@ -206,7 +206,7 @@ PHP and MariaDB project, from form to database.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:ec4899&height=2" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3b82f6,100:22d3ee&height=2" width="100%" alt="divider" />
 
 ## 🤝 Let's Connect
 
@@ -238,6 +238,6 @@ PHP and MariaDB project, from form to database.
 
 <sub>Thanks for stopping by — feel free to ⭐ a repo if you like what you see!</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:ec4899&height=140&section=footer&animation=twinkling" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1026,50:1d4ed8,100:22d3ee&height=140&section=footer&animation=twinkling" width="100%" alt="Footer" />
 
 </div>
